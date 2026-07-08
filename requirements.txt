@@ -1,0 +1,4 @@
+mediapipe
+mujoco
+opencv-python
+numpy

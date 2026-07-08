@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"/d/Desktop/cursor hack2\" && cp -r _menagerie/franka_emika_panda models/ && cd models/franka_emika_panda && sed '/<keyframe>/,/<\\\\/keyframe>/d' panda.xml > panda_nokey.xml && echo \"keyframe lines left: $\\(grep -c keyframe panda_nokey.xml || true\\)\" && grep -n \"compiler\\\\|meshdir\" panda.xml | head -3 && ls ../../models/franka_emika_panda | head)",
+      "Bash(python -)",
+      "Bash(curl -L -o \"/d/Desktop/cursor hack2/models/hand_landmarker.task\" \"https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/latest/hand_landmarker.task\")",
+      "Bash(python -c ' *)",
+      "Bash(tasklist //FI \"IMAGENAME eq python.exe\")"
+    ]
+  }
+}
